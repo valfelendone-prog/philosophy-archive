@@ -1,5 +1,6 @@
 site_name: 哲学・原典分析アーカイブ
 site_description: AIを用いて作成した調査結果・原典分析プロンプト集
+site_url: https://valfelendone-prog.github.io/philosophy-archive/
 
 docs_dir: ../20260711
 site_dir: site
